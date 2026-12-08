@@ -13,6 +13,7 @@ const categories = [
 ];
 
 const entries = [
+  {"id":94,"category":"法术","name":"观察灵素","subtitle":"法术 · 新增资料","meta":"消耗一回合","tags":["法术","文档资料"],"description":"判定与消耗：进行一次灵感判定\n法术效果：侦察身边1d5个灵素","updated":100},
   {"id":93,"category":"法术","name":"灵魂激流","subtitle":"法术 · 新增资料","meta":"消耗11点灵素","tags":["法术","文档资料"],"description":"判定与消耗：一次行动释放\n法术效果：造成10d10的魔法伤害","updated":99},
   {"id":92,"category":"机制","name":"死亡抵抗","subtitle":"机制 · 新增资料","meta":"待补充","tags":["机制"],"description":"触发条件：在受到致命伤时\n核心规则：血量维持在1，死亡抵抗层数-1","updated":98},
   {"id":91,"category":"法术","name":"怠见死亡","subtitle":"法术 · 新增资料","meta":"智力判定","tags":["法术","文档资料"],"description":"判定与消耗：立刻扣除目标其惰性强度的血量，给予对方一次死亡抵抗","updated":97},
