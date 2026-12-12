@@ -88,7 +88,7 @@ const entries = [
   {"id": 34, "category": "特殊效果词条", "name": "冻伤", "subtitle": "特殊效果词条 · 文档资料", "meta": "文档资料", "tags": ["特殊效果词条"], "description": "每次行动受到（冻伤层数*冻伤强度）的伤害。可以选择消耗一次行动取暖来消除一层冻伤强度", "updated": 23},
   {"id": 35, "category": "战斗技巧", "name": "即刻，斩杀（1段）", "subtitle": "战斗技巧 · 文档资料", "meta": "文档资料", "tags": ["战斗技巧"], "description": "进行三次攻击判定 均成功后进行1d100判断 等于4时秒杀对手 （对部分敌人无效）", "updated": 22},
   {"id": 36, "category": "武器", "name": "科洛迪的法杖", "subtitle": "武器 · 文档资料", "meta": "文档资料", "tags": ["武器"], "description": "10d6+20法术加成 施放法术时改用rd95的骰子 需求智力：200 需求mp：90", "updated": 21},
-  {"id": 37, "category": "特殊效果词条", "name": "烧伤/烫伤", "subtitle": "特殊效果词条 · 文档资料", "meta": "文档资料", "tags": ["特殊效果词条"], "description": "受到（烧伤等级*烫伤回合）的伤害和（烧伤等级*10）%的生命上限。然后烫伤回合-1，烧伤等级/2，向下取整", "updated": 20},
+  {"id":37,"category":"特殊效果词条","name":"烧伤/烫伤","subtitle":"特殊效果词条 · 文档资料","meta":"文档资料","tags":["特殊效果词条"],"description":"受到（烧伤等级*烫伤回合）的伤害和（烧伤等级）的生命上限。然后烫伤回合-1，烧伤等级/2，向下取整","updated":102},
   {"id": 38, "category": "特殊效果词条", "name": "破裂X", "subtitle": "特殊效果词条 · 文档资料", "meta": "文档资料", "tags": ["特殊效果词条"], "description": "目标的护甲下降X,X不会自然下降", "updated": 19},
   {"id": 39, "category": "地图", "name": "尸体身上的地图", "subtitle": "地图 · 文档资料", "meta": "文档资料", "tags": ["地图"], "description": "文档中未提供额外说明。", "updated": 18},
   {"id": 40, "category": "挑战", "name": "心中的阿米诺斯 心中的苟 心中的科洛迪 希望王", "subtitle": "挑战 · 文档资料", "meta": "文档资料", "tags": ["挑战"], "description": "心中的典狱长挑战", "updated": 17},
